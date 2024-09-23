@@ -79,57 +79,6 @@
 </div>
 </details>
 
-<details>
-<summary>🌱 Section 6: </summary>
-<div markdown="1">
-
-- [Section 6 정리 이해림]()
-
-- [Section 6 정리 김혜림]()
-
-- [Section 6 정리 윤현서]()
-
-- [Section 6 정리 하예영]()
-
-</div>
-</details>
-
-</div>
-</details>
-
-<details>
-<summary>🌱 Section 7: </summary>
-<div markdown="1">
-
-- [Section 7 정리 이해림]()
-
-- [Section 7 정리 김혜림]()
-
-- [Section 7 정리 윤현서]()
-
-- [Section 7 정리 하예영]()
-
-</div>
-</details>
-
-</div>
-</details>
-
-<details>
-<summary>🌱 Section 8: </summary>
-<div markdown="1">
-
-- [Section 8 정리 이해림]()
-
-- [Section 8 정리 김혜림]()
-
-- [Section 8 정리 윤현서]()
-
-- [Section 8 정리 하예영]()
-
-</div>
-</details>
-
 
 ## 🎯 Troubleshooting
 
