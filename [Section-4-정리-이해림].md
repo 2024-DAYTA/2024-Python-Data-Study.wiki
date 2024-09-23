@@ -11,7 +11,7 @@ x와 y가 어떠한 관계를 가지고 있는지 y = wx + b와 같은 수식을
 3. 차이 줄이기 (cost function을 시각화(이차방정식) 하자 -> 비용이 최소화되는 지점, 이때의 w값이 중요)<br/>
 ![image](https://github.com/user-attachments/assets/9b7e065a-33cc-424e-a684-a52286f86101)
 
-- [ ] 의사결정나무 회귀 알고리즘
+- [ ] 의사결정나무 회귀 알고리즘<br/>
 
 ## 회귀 모델의 평가 방법<br/>
 
