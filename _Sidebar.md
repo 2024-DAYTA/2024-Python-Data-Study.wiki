@@ -6,7 +6,7 @@
 
 - [Section 1 정리 이해림](https://github.com/2024-DAYTA/2024-Python-Data-Study/wiki/%5BSection-1-%EC%A0%95%EB%A6%AC-%EC%9D%B4%ED%95%B4%EB%A6%BC%5D)
 
-- [Section 1 정리 김혜림]
+- [Section 1 정리 김혜림](https://github.com/2024-DAYTA/2024-Python-Data-Study/wiki/%5BSection-1-%EC%A0%95%EB%A6%AC-%EA%B9%80%ED%98%9C%EB%A6%BC%5D)
 
 - [Section 1 정리 윤현서]
 
