@@ -6,11 +6,11 @@
 
 - [Section 1 정리 이해림](https://github.com/2024-DAYTA/2024-Python-Data-Study/wiki/%5BSection-1-%EC%A0%95%EB%A6%AC-%EC%9D%B4%ED%95%B4%EB%A6%BC%5D)
 
-- [Section 1 정리 김혜림]()
+- [Section 1 정리 김혜림]
 
-- [Section 1 정리 윤현서]()
+- [Section 1 정리 윤현서]
 
-- [Section 1 정리 하예영]()
+- [Section 1 정리 하예영]
 
 
 </div>
@@ -22,11 +22,11 @@
 
 - [Section 2 정리 이해림](https://github.com/2024-DAYTA/2024-Python-Data-Study/wiki/%5BSection-2-%EC%A0%95%EB%A6%AC-%EC%9D%B4%ED%95%B4%EB%A6%BC%5D)
 
-- [Section 2 정리 김혜림]()
+- [Section 2 정리 김혜림]
 
-- [Section 2 정리 윤현서]()
+- [Section 2 정리 윤현서]
 
-- [Section 2 정리 하예영]()
+- [Section 2 정리 하예영]
 
 </div>
 </details>
@@ -37,11 +37,11 @@
 
 - [Section 3 정리 이해림](https://github.com/2024-DAYTA/2024-Python-Data-Study/wiki/%5BSection-3-%EC%A0%95%EB%A6%AC-%EC%9D%B4%ED%95%B4%EB%A6%BC%5D)
 
-- [Section 3 정리 김혜림]()
+- [Section 3 정리 김혜림]
 
-- [Section 3 정리 윤현서]()
+- [Section 3 정리 윤현서]
 
-- [Section 3 정리 하예영]()
+- [Section 3 정리 하예영]
 
 </div>
 </details>
@@ -50,13 +50,13 @@
 <summary>🌱 Section 4: </summary>
 <div markdown="1">
 
-- [Section 4 정리 이해림]()
+- [Section 4 정리 이해림]
 
-- [Section 4 정리 김혜림]()
+- [Section 4 정리 김혜림]
 
-- [Section 4 정리 윤현서]()
+- [Section 4 정리 윤현서]
 
-- [Section 4 정리 하예영]()
+- [Section 4 정리 하예영]
 
 </div>
 </details>
@@ -65,13 +65,13 @@
 <summary>🌱 Section 5: </summary>
 <div markdown="1">
 
-- [Section 5 정리 이해림]()
+- [Section 5 정리 이해림]
 
-- [Section 5 정리 김혜림]()
+- [Section 5 정리 김혜림]
 
-- [Section 5 정리 윤현서]()
+- [Section 5 정리 윤현서]
 
-- [Section 5 정리 하예영]()
+- [Section 5 정리 하예영]
 
 </div>
 </details>
